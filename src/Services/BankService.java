@@ -13,7 +13,7 @@ public class BankService {
             Connection con = JDBCConnection.getConnection();
             Statement st = con.createStatement();
 
-            // Check if customer exists
+           
             ResultSet rs = st.executeQuery("SELECT * FROM customers WHERE customer_id=" + customerId);
             if (!rs.next()) {
                 System.out.println("Customer ID " + customerId + " does not exist. Create customer first!");
